@@ -1,0 +1,107 @@
+/******************************
+       Universal Styles
+******************************/
+@import url('https://fonts.googleapis.com/css2?family=Waterfall&display=swap');
+
+*{
+       margin: 0;
+       padding: 0;
+       font-family: "Waterfall", cursive;
+       box-sizing: border-box;
+}
+
+html{
+       scroll-behavior: smooth;
+}
+
+body{
+       background: #20b2aa;
+       color: #da70d6;
+}
+
+/******************************
+       Navbar Styles
+******************************/
+
+.container{
+       padding: 10px 10%;
+}
+
+.dog{
+       width: 250px;
+}
+
+nav{
+       display: flex;
+       align-items: center;
+       justify-content: space-between;
+       flex-wrap: wrap;
+}
+
+nav ul li{
+       display: inline-block;
+       list-style: none;
+       margin: 10px 20px;
+}
+
+nav ul li a{
+color: #da70d6;
+text-decoration: none;
+font-size: 30px;
+position: relative;
+}
+
+nav ul li a::after{
+       content: '';
+       width: 0;
+       height: 3px;
+       background-color: deeppink;
+       position: absolute;
+       left: 0;
+       bottom: -6px;
+       transition: 0.5s;
+}
+
+nav ul li a:hover::after{
+       width: 100%;
+}
+
+/******************************
+       Header Styles
+******************************/
+
+.row{
+       display:flex;
+       justify-content: space-between;
+       flex-wrap: wrap;
+}
+
+.header-col-1{
+       flex-basis: 50%;
+}
+      
+.header-col-2{
+       flex-basis: 50%;
+       margin-top: -100px;
+}
+
+.header-col-2 img{
+       width: 100%;
+}
+
+.header-text{
+       margin: 20%;
+       font-size: 25px;
+}
+       
+.header-text p{
+       font-size: 25px;
+}   
+
+.header-text h1{
+       font-size: 45px;
+       margin-top: 20px;
+}
+
+
+
